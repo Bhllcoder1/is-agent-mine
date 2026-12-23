@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="is-agent-mine: user, agent or unknown? Know which credential signed every API request.">
+<rect width="1280" height="640" fill="#0D131D"/>
+<g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<text x="80" y="262" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="64" font-weight="700" fill="#F3F5F8" textLength="500" lengthAdjust="spacingAndGlyphs">is-agent-mine</text>
+<text x="80" y="330" font-size="31" fill="#C3CAD6">Know which credential signed</text>
+<text x="80" y="372" font-size="31" fill="#C3CAD6">every request to your API.</text>
+<text x="80" y="440" font-size="22" fill="#8B95A7">Self-hosted. HMAC-SHA256. Your own keys.</text>
+<g transform="translate(680 100)">
+<rect width="520" height="128" rx="14" fill="#151D2A" stroke="#6CB6FF" stroke-opacity=".55" stroke-width="2"/>
+<g transform="translate(64 64)" fill="none" stroke="#6CB6FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-10" r="11"/><path d="M-20 22c0-13 9-20 20-20s20 7 20 20"/></g>
+<text x="120" y="56" font-size="30" font-weight="700" fill="#6CB6FF">user</text>
+<text x="120" y="94" font-size="21" fill="#A9B2C1">Signed with a user credential</text>
+<text x="492" y="55" font-size="21" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" fill="#F3F5F8">alice</text>
+</g>
+<g transform="translate(680 252)">
+<rect width="520" height="128" rx="14" fill="#151D2A" stroke="#FFB454" stroke-opacity=".55" stroke-width="2"/>
+<g transform="translate(64 64)" fill="none" stroke="#FFB454" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="-19" y="-10" width="38" height="30" rx="8"/><path d="M0-10v-10"/><circle cx="0" cy="-23" r="3"/><path d="M-8 1v6M8 1v6"/></g>
+<text x="120" y="56" font-size="30" font-weight="700" fill="#FFB454">agent</text>
+<text x="120" y="94" font-size="21" fill="#A9B2C1">Signed for its owner, alice</text>
+<text x="492" y="55" font-size="21" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" fill="#F3F5F8">helper-bot</text>
+</g>
+<g transform="translate(680 404)">
+<rect width="520" height="128" rx="14" fill="#151D2A" stroke="#8B95A7" stroke-opacity=".55" stroke-width="2" stroke-dasharray="7 7"/>
+<g transform="translate(64 64)" fill="none" stroke="#8B95A7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-8a9.500 9.500 0 1 1 13 9c-3 1.500-4 3-4 7"/><path d="M0 18v.5"/></g>
+<text x="120" y="56" font-size="30" font-weight="700" fill="#8B95A7">unknown</text>
+<text x="120" y="94" font-size="21" fill="#A9B2C1">Logged, or rejected with 401</text>
+<text x="492" y="55" font-size="21" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" fill="#F3F5F8">no signature</text>
+</g>
+</g>
+</svg>

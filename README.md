@@ -1,5 +1,7 @@
 # is-agent-mine
 
+![is-agent-mine shows which credential signed each API request: a user, an agent, or unknown](docs/images/banner.png)
+
 A self-hosted Python package that checks, with HMAC-SHA256 and your own secret keys, which credential signed a request to
 your API: a **user client** or an **AI agent**.
 
