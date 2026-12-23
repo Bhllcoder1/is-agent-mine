@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "is-agent-mine"
+version = "0.1.0"
+description = "Self-hosted verification of whether an API request came from your user client or your AI agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+client = ["httpx>=0.27"]
+redis = ["redis>=5"]
+postgres = ["psycopg[binary]>=3.1.12"]
+dev = [
+    "pytest>=8", "httpx>=0.27", "fastapi>=0.110", "uvicorn>=0.29", "websockets>=12",
+    "redis>=5", "psycopg[binary]>=3.1.12", "flask>=3", "django>=4.2", "waitress>=3",
+]
+
+[project.urls]
+Repository = "https://github.com/Bhllcoder1/is-agent-mine"
+
+[project.scripts]
+is-agent-mine = "is_agent_mine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.credential.json

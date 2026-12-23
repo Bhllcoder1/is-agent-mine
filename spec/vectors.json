@@ -1,0 +1,686 @@
+{
+  "version": "v1",
+  "master_keys": {
+    "k1": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8"
+  },
+  "vectors": [
+    {
+      "name": "simple get",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/v1/models",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "X2DziYp8S0_FkliHZ3jWyUD2JkcEsSs3y9GNsVWyZlA",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.X2DziYp8S0_FkliHZ3jWyUD2JkcEsSs3y9GNsVWyZlA"
+    },
+    {
+      "name": "post with body",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "POST",
+      "target": "/v1/messages",
+      "headers": [],
+      "body_base64url": "eyJtIjoiSGVsbG8ifQ",
+      "fields": {
+        "client": "cli"
+      },
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6eyJjbGllbnQiOiJjbGkifX0",
+      "signature": "JHGHGFdyp3V2AcKQNmmQ7wlmxEJDvTSkP7yBUibqAG8",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6eyJjbGllbnQiOiJjbGkifX0.JHGHGFdyp3V2AcKQNmmQ7wlmxEJDvTSkP7yBUibqAG8"
+    },
+    {
+      "name": "agent with owner",
+      "credential": {
+        "kind": "agent",
+        "id": "bot",
+        "owner": "alice",
+        "key_id": "k1",
+        "generation": 3,
+        "key": "T01-BHWVmjfLAY5r4hK_HNrBZW0hB1PAuT-zLKALJCE"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "POST",
+      "target": "/v1/messages",
+      "headers": [],
+      "body_base64url": "e30",
+      "fields": {
+        "client": "sdk"
+      },
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJhZ2VudCIsImlkIjoiYm90Iiwib3duIjoiYWxpY2UiLCJnZW4iOjMsInRzIjoxODAwMDAwMDAwLCJuIjoibm9uY2UtMSIsImYiOnsiY2xpZW50Ijoic2RrIn19",
+      "signature": "VRAS09tE7uejNRKmnpiw3qYYDdh6MOfVVXvwGq89T8s",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJhZ2VudCIsImlkIjoiYm90Iiwib3duIjoiYWxpY2UiLCJnZW4iOjMsInRzIjoxODAwMDAwMDAwLCJuIjoibm9uY2UtMSIsImYiOnsiY2xpZW50Ijoic2RrIn19.VRAS09tE7uejNRKmnpiw3qYYDdh6MOfVVXvwGq89T8s"
+    },
+    {
+      "name": "query kept as sent",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/s?b=2&a=1&a=%20x&e=",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "rF0FDoF73Jxv-fto8irYPPe4HhLTiCau19xFhQ-4RoQ",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.rF0FDoF73Jxv-fto8irYPPe4HhLTiCau19xFhQ-4RoQ"
+    },
+    {
+      "name": "empty query",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/s?",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "ns-bWkuvixkZxJVueAPpsKB68ZRs1CoBY_P140kqH5U",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.ns-bWkuvixkZxJVueAPpsKB68ZRs1CoBY_P140kqH5U"
+    },
+    {
+      "name": "second question mark",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/s?a=b?c",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "mbjLesVQuDAkAH9-EvfpPk7Ac2xnjzwsZ4j40yBteXk",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.mbjLesVQuDAkAH9-EvfpPk7Ac2xnjzwsZ4j40yBteXk"
+    },
+    {
+      "name": "encoded path",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/a%2Fb/%C3%BC",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "L5vT6y3E8fCw8RIdU-xD4JHdDqhJrzLyGe9Kx2pCga4",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.L5vT6y3E8fCw8RIdU-xD4JHdDqhJrzLyGe9Kx2pCga4"
+    },
+    {
+      "name": "lowercase method",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "post",
+      "target": "/",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "rVhbXbuhWJFKzsb9B6JyccInQo6EfBIwI8xxAFBACMU",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.rVhbXbuhWJFKzsb9B6JyccInQo6EfBIwI8xxAFBACMU"
+    },
+    {
+      "name": "signed headers",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "x-a",
+          "x-absent",
+          "x-b"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [
+        [
+          "X-A",
+          " 1 "
+        ],
+        [
+          "x-b",
+          "2"
+        ],
+        [
+          "X-B",
+          "3"
+        ],
+        [
+          "x-other",
+          "9"
+        ]
+      ],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "pv0VmOehjg0lq71Vdgc4Qo0c0JCfhaEJULJnmTN0FwU",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.pv0VmOehjg0lq71Vdgc4Qo0c0JCfhaEJULJnmTN0FwU"
+    },
+    {
+      "name": "empty signed header",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "x-a"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [
+        [
+          "x-a",
+          ""
+        ]
+      ],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "4PgS6mYAO_iOZRoawV5GMGVBPaY2seiRco4hlSz--EE",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.4PgS6mYAO_iOZRoawV5GMGVBPaY2seiRco4hlSz--EE"
+    },
+    {
+      "name": "unicode id and field",
+      "credential": {
+        "kind": "agent",
+        "id": "ay\u015fe-\ud83e\udd16",
+        "owner": "\u015firket",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "LMpn3ZskbOKpr920jpTY7pJZiSuSZUY4iVKvcwjR5nY"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {
+        "note": "\u00fc \"\\ /"
+      },
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJhZ2VudCIsImlkIjoiYXnFn2Ut8J-kliIsIm93biI6IsWfaXJrZXQiLCJnZW4iOjEsInRzIjoxODAwMDAwMDAwLCJuIjoibm9uY2UtMSIsImYiOnsibm90ZSI6IsO8IFwiXFwgLyJ9fQ",
+      "signature": "m-MgxsnhRFS4B8QrEX0Qp_-hLUiKVhyrBVHPgyJfFVc",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJhZ2VudCIsImlkIjoiYXnFn2Ut8J-kliIsIm93biI6IsWfaXJrZXQiLCJnZW4iOjEsInRzIjoxODAwMDAwMDAwLCJuIjoibm9uY2UtMSIsImYiOnsibm90ZSI6IsO8IFwiXFwgLyJ9fQ.m-MgxsnhRFS4B8QrEX0Qp_-hLUiKVhyrBVHPgyJfFVc"
+    },
+    {
+      "name": "binary body",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "PUT",
+      "target": "/f",
+      "headers": [],
+      "body_base64url": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0-P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn-AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq-wsbKztLW2t7i5uru8vb6_wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t_g4eLj5OXm5-jp6uvs7e7v8PHy8_T19vf4-fr7_P3-_w",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "v7p_9letVhaicDrX7Xd0Dg9-seKj1N6PRMMV3IY9SfQ",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.v7p_9letVhaicDrX7Xd0Dg9-seKj1N6PRMMV3IY9SfQ"
+    },
+    {
+      "name": "only spaces and tabs are trimmed",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "x-a"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [
+        [
+          "x-a",
+          " \t 1 \t2\t "
+        ]
+      ],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "Mm0r4d1qMRemJ1V_EnjDGEL7F_bH53kX6vI3jBqUvRQ",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.Mm0r4d1qMRemJ1V_EnjDGEL7F_bH53kX6vI3jBqUvRQ"
+    },
+    {
+      "name": "no-break space is kept",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "x-a"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [
+        [
+          "x-a",
+          "\u00a01\u00a0 "
+        ]
+      ],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "2JEi0fV7HOCYhiw_bDdNatw8TSV9mHrNCptYzrmKwaY",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.2JEi0fV7HOCYhiw_bDdNatw8TSV9mHrNCptYzrmKwaY"
+    },
+    {
+      "name": "non-ascii header value",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "x-a"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [
+        [
+          "x-a",
+          "M\u00fcnchen"
+        ]
+      ],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "H9CmdB4bfIR3YEmW3M7rMKu8gkWfsQ2bAqueBN2zRZs",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.H9CmdB4bfIR3YEmW3M7rMKu8gkWfsQ2bAqueBN2zRZs"
+    },
+    {
+      "name": "content type signed",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "content-encoding",
+          "content-type"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "POST",
+      "target": "/v1/messages",
+      "headers": [
+        [
+          "Content-Type",
+          "application/json"
+        ]
+      ],
+      "body_base64url": "e30",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "o7-AeJ8s_O0oREkvb_JkPDcF2vfY_bfrSaqWZYQis9A",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.o7-AeJ8s_O0oREkvb_JkPDcF2vfY_bfrSaqWZYQis9A"
+    },
+    {
+      "name": "default headers absent",
+      "credential": {
+        "kind": "user",
+        "id": "alice",
+        "owner": "",
+        "key_id": "k1",
+        "generation": 1,
+        "key": "0E2_xSN9YpQQkfeDWUUOpdmj_Mc4jL-Q1pvBdK-R3vU"
+      },
+      "policy": {
+        "audience": "example-api",
+        "max_age": 60,
+        "signed_headers": [
+          "content-encoding",
+          "content-type"
+        ],
+        "fields": {
+          "client": {
+            "required": [],
+            "allowed": null
+          },
+          "note": {
+            "required": [],
+            "allowed": null
+          }
+        }
+      },
+      "method": "GET",
+      "target": "/",
+      "headers": [],
+      "body_base64url": "",
+      "fields": {},
+      "ts": 1800000000,
+      "nonce": "nonce-1",
+      "claims": "eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319",
+      "signature": "DYTe6K4ngyQHpiL-u6CvBJKkSLf1IxLMRPPPamIn1TI",
+      "token": "v1.eyJraWQiOiJrMSIsImtpbmQiOiJ1c2VyIiwiaWQiOiJhbGljZSIsIm93biI6IiIsImdlbiI6MSwidHMiOjE4MDAwMDAwMDAsIm4iOiJub25jZS0xIiwiZiI6e319.DYTe6K4ngyQHpiL-u6CvBJKkSLf1IxLMRPPPamIn1TI"
+    }
+  ]
+}
